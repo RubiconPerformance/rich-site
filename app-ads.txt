@@ -1,0 +1,33 @@
+# Rich: Idle Business Empire - IAB Tech Lab app-ads.txt Template
+#
+# DEPLOYMENT INSTRUCTIONS (REQUIRED BEFORE PRODUCTION AD MONETIZATION):
+# 1. Host this file at the ROOT of the exact developer website domain declared
+#    in Google Play Console (Store settings -> Website) and Apple App Store
+#    Connect (Marketing URL / Support URL root domain):
+#      https://<your-developer-domain>/app-ads.txt
+#    Note: GitHub Pages project subpaths (e.g. /rich-site/app-ads.txt) are NOT
+#    crawled by IAB app-ads.txt validators; deploy to the root domain
+#    (e.g. https://rubiconperformance.github.io/app-ads.txt or a custom root domain)
+#    returning HTTP 200 with Content-Type: text/plain.
+# 2. Replace the commented placeholder lines below with the exact authorized
+#    seller lines exported from your live consoles:
+#      - AppLovin MAX Dashboard -> Account -> app-ads.txt Info (copy full block)
+#      - Google AdMob Console -> Apps -> View all apps -> app-ads.txt tab
+#      - Additional mediated demand networks (Liftoff/Vungle, Unity Ads, Mintegral)
+#        as provided in AppLovin MAX's consolidated app-ads.txt export.
+# 3. Never commit placeholder pub IDs as active uncommented lines. Uncomment and
+#    populate real publisher IDs only when deploying to the live domain.
+#
+# Format per IAB Tech Lab app-ads.txt v1.0:
+# <ad_system_domain>, <publisher_account_id>, <DIRECT|RESELLER>[, <certification_authority_id>]
+#
+# --- Google AdMob (replace pub-XXXXXXXXXXXXXXXX with Rubicon AdMob Publisher ID) ---
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# --- AppLovin MAX (paste full AppLovin MAX dashboard export below) ---
+# applovin.com, XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX, DIRECT, d609a09f65792154
+#
+# --- Mediated Networks (paste exact lines from MAX / network dashboards) ---
+# unity3d.com, XXXXXXX, DIRECT, 96c0032833642663
+# vungle.com, XXXXXXXXXXXXXXXXXXXXXXXX, DIRECT, 1859607117031215
+# mintegral.com, XXXXXX, DIRECT, 1656221114574642
