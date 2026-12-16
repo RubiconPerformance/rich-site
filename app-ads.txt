@@ -1,4 +1,4 @@
-# Rich: Idle Business Empire - IAB Tech Lab app-ads.txt Template
+# Rich: Street to Billionaire - IAB Tech Lab app-ads.txt Template
 #
 # DEPLOYMENT INSTRUCTIONS (REQUIRED BEFORE PRODUCTION AD MONETIZATION):
 # 1. Host this file at the ROOT of the exact developer website domain declared
